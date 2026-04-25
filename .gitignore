@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+*.egg-info/
+dist/
+.DS_Store
+.vscode/
+.idea/
+db.sqlite3
+node_modules/
+*.log
+chroma_db/
+logs/*.log
+agentic-ecommerce-brain/

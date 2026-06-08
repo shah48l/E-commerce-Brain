@@ -574,11 +574,3 @@ Total: ~3.5s
 | `DEBUG` | Enable SQL logging | ✅ |
 
 ---
-
-## 📄 License
-
-Internal project — EPAM Systems Training Batch #9 FY25
-
----
-
-*Built with ❤️ as part of Agentic AI Final Project*
